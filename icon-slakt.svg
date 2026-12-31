@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The family version: a family tree on the top map layer, in the premium palette. Motif inside the maskable safe zone. -->
+  <rect width="512" height="512" fill="#1f5a5c"/>
+  <path d="M256 292 L416 372 L256 452 L96 372 Z" fill="#6e3b5c" stroke="#efedea" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M256 170 V236 M156 304 V262 Q156 236 182 236 H330 Q356 236 356 262 V304" fill="none" stroke="#efedea" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="256" cy="136" r="46" fill="#efedea"/>
+  <circle cx="156" cy="322" r="40" fill="#efedea"/>
+  <circle cx="356" cy="322" r="40" fill="#efedea"/>
+</svg>
