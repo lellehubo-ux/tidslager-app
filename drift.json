@@ -1,0 +1,7 @@
+{
+  "om": "Driftfilen. Sätt ett lager till false för att stänga av det utan nytt bygge. Filen kan bara stänga av, aldrig slå på det som bygget saknar. Se docs/DRIFT.md.",
+  "redaktionellt": true,
+  "research": true,
+  "inpassadeKartor": true,
+  "chatt": true
+}
